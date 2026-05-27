@@ -1,0 +1,292 @@
+.authShell {
+  position: relative;
+  min-height: calc(100vh - 52px - 52px);
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.glowOrb {
+  position: absolute;
+  inset: auto auto 10% 10%;
+  width: 28rem;
+  height: 28rem;
+  background: radial-gradient(circle, rgba(232, 168, 32, 0.16), rgba(232, 168, 32, 0) 68%);
+  filter: blur(10px);
+  pointer-events: none;
+}
+
+.authGrid {
+  position: relative;
+  width: min(1180px, 100%);
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(360px, 0.9fr);
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.brandPanel,
+.formPanel {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background:
+    linear-gradient(180deg, rgba(24, 24, 24, 0.96), rgba(17, 17, 17, 0.98)),
+    var(--surface);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
+  overflow: hidden;
+}
+
+.brandPanel {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  min-height: 680px;
+}
+
+.brandPanel::after,
+.formPanel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.38), transparent 86%);
+  pointer-events: none;
+}
+
+.brandMark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: fit-content;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid rgba(232, 168, 32, 0.22);
+  border-radius: 999px;
+  background: rgba(232, 168, 32, 0.08);
+  font-family: var(--font-display);
+  letter-spacing: 0.14em;
+  font-size: 1.05rem;
+}
+
+.heroCopy {
+  max-width: 34rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--amber);
+  font-size: 0.7rem;
+}
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 5vw, 5.1rem);
+  line-height: 0.95;
+  letter-spacing: 0.08em;
+}
+
+.heroText {
+  max-width: 30rem;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.featureList {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.featureCard {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  padding: 0.95rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.featureCard strong {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.05em;
+}
+
+.featureCard span {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+}
+
+.formPanel {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 680px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.cardLabel {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--text-dim);
+  font-size: 0.68rem;
+}
+
+.cardLink {
+  color: var(--amber);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  line-height: 0.98;
+  letter-spacing: 0.08em;
+}
+
+.cardSubtitle {
+  margin-top: 0.7rem;
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+  max-width: 24rem;
+}
+
+.form {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.42rem;
+}
+
+.field span {
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.field input {
+  width: 100%;
+  height: 48px;
+  padding: 0 1rem;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.field input::placeholder {
+  color: var(--text-dim);
+}
+
+.field input:focus {
+  border-color: var(--amber);
+  box-shadow: 0 0 0 3px rgba(232, 168, 32, 0.08);
+}
+
+.inlineFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.primaryBtn {
+  margin-top: 0.5rem;
+  height: 50px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  background: linear-gradient(135deg, var(--amber), #f1c14d);
+  color: var(--black);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 14px 40px rgba(232, 168, 32, 0.18);
+  transition: transform var(--transition), box-shadow var(--transition), opacity var(--transition);
+}
+
+.primaryBtn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 48px rgba(232, 168, 32, 0.24);
+}
+
+.primaryBtn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.helperText {
+  margin-top: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}
+
+.helperText a {
+  color: var(--amber);
+}
+
+@media (max-width: 960px) {
+  .authShell {
+    padding: 1rem;
+  }
+
+  .authGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .brandPanel,
+  .formPanel {
+    min-height: unset;
+  }
+
+  .brandPanel {
+    padding: 1.4rem;
+  }
+
+  .formPanel {
+    padding: 1.4rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .inlineFields {
+    grid-template-columns: 1fr;
+  }
+
+  .cardHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .heroTitle {
+    font-size: clamp(2.4rem, 12vw, 3.4rem);
+  }
+}

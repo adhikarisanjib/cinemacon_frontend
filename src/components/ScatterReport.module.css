@@ -1,0 +1,118 @@
+.report, .empty {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.empty {
+  align-items: center;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  line-height: 1.6;
+  padding: 2rem 1.25rem;
+}
+
+.refreshBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  background: var(--surface-2);
+  transition: all var(--transition);
+}
+.refreshBtn:hover { border-color: var(--border-light); color: var(--text-primary); }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius);
+}
+
+.good { background: rgba(61,202,110,0.12); color: #3dca6e; border: 1px solid rgba(61,202,110,0.2); }
+.warn { background: rgba(232,168,32,0.12); color: var(--amber); border: 1px solid var(--amber-dim); }
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.statNum { font-size: 2.5rem; font-family: var(--font-display); line-height: 1; }
+.numGood { color: #3dca6e; }
+.numWarn { color: var(--amber); }
+.statLabel { font-size: 0.72rem; color: var(--text-dim); margin-top: 0.25rem; }
+
+.perfect {
+  font-size: 0.78rem;
+  color: #3dca6e;
+  text-align: center;
+  padding: 0.75rem;
+  background: rgba(61,202,110,0.06);
+  border: 1px solid rgba(61,202,110,0.15);
+  border-radius: var(--radius);
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.rowItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.rowName {
+  font-size: 0.72rem;
+  color: var(--amber);
+  font-weight: 500;
+  width: 44px;
+  flex-shrink: 0;
+  padding-top: 0.15rem;
+}
+
+.seats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.seatTag {
+  font-size: 0.65rem;
+  padding: 0.15rem 0.4rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border-light);
+  border-radius: 2px;
+  color: var(--text-secondary);
+}
+
+.note {
+  font-size: 0.68rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+}

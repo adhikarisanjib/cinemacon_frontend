@@ -1,0 +1,207 @@
+.page { animation: fadeUp 0.35s ease; }
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  letter-spacing: 0.12em;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.subtitle {
+  margin-top: 0.4rem;
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+}
+
+.newBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1.2rem;
+  background: var(--amber);
+  color: var(--black);
+  border-radius: var(--radius);
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition: opacity var(--transition), transform var(--transition);
+  flex-shrink: 0;
+}
+.newBtn:hover { opacity: 0.88; transform: translateY(-1px); }
+
+.form {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.formInner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.input {
+  flex: 1;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.55rem 0.9rem;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  outline: none;
+  min-width: 200px;
+  transition: border-color var(--transition);
+}
+.input:focus { border-color: var(--amber); }
+.input::placeholder { color: var(--text-dim); }
+
+.submitBtn {
+  padding: 0.55rem 1.2rem;
+  background: var(--amber);
+  color: var(--black);
+  border-radius: var(--radius);
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  transition: opacity var(--transition);
+}
+.submitBtn:hover { opacity: 0.85; }
+.submitBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.cancelBtn {
+  padding: 0.55rem 1rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  transition: color var(--transition);
+}
+.cancelBtn:hover { color: var(--text-primary); }
+
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-secondary);
+  padding: 3rem 0;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--border-light);
+  border-top-color: var(--amber);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 6rem 0;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  cursor: pointer;
+  animation: fadeUp 0.35s ease both;
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+.card:hover {
+  border-color: var(--border-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.sessionId {
+  font-size: 0.7rem;
+  color: var(--amber);
+  letter-spacing: 0.1em;
+  background: var(--amber-glow);
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius);
+}
+
+.deleteBtn {
+  color: var(--text-dim);
+  padding: 0.25rem;
+  border-radius: var(--radius);
+  transition: color var(--transition), background var(--transition);
+}
+.deleteBtn:hover { color: #e05252; background: rgba(224,82,82,0.1); }
+
+.movieTitle {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.stats {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.stat { display: flex; flex-direction: column; }
+.statVal { font-size: 1.1rem; color: var(--text-primary); }
+.statLabel { font-size: 0.68rem; color: var(--text-dim); letter-spacing: 0.05em; }
+
+.progressBar {
+  height: 2px;
+  background: var(--border);
+  border-radius: 1px;
+  margin-bottom: 0.75rem;
+  overflow: hidden;
+}
+.progressFill {
+  height: 100%;
+  background: var(--amber);
+  border-radius: 1px;
+  transition: width 0.5s ease;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.totalSeats { font-size: 0.72rem; color: var(--text-dim); }
